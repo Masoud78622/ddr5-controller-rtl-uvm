@@ -1,0 +1,22 @@
+# Questa / ModelSim
+work/
+*.wlf
+*.wlf.lock
+*.qdb
+*.qpg
+*.qtl
+*_opt/
+transcript
+vsim.wlf
+
+# Generated logs / temporary files
+*.log
+*.bak
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
